@@ -15,7 +15,7 @@ Homework: Mini Shopping Cart
   2. Students will be able to use lists to store, update, and display information.
 
 
-How to Run
+How to Run:
   Open escape_room.py or shopping_cart.py in Thonny and click Run.
   The Escape Room code contains an intentional logic error for students to identify and correct.
   Student instructions and the instructor outline are included in this folder.
