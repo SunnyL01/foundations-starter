@@ -3,7 +3,7 @@
 # Main Topic: Conditionals
 
 # Challenge 1: Enter the Room
-def can_enter (card, code, alarm):
+def can_enter(card, code, alarm):
     """Check whether the entrance door opens."""
     # The player needs an access card OR an entry code to open the door.
     # The alarm must NOT be active. 
@@ -30,7 +30,7 @@ def challenge_one():
         
 
 # Challenge 2: Choose the Correct Door
-def choose_door (keys):
+def choose_door(keys):
     """Choose a door based on the number of keys."""
     # 0 keys: Neither door can be opened.
     # 1-2 keys: Open the wooden door.
@@ -47,7 +47,7 @@ def choose_door (keys):
 def challenge_two():
     """Run the second Escape Room Challenge."""
     print("\nChallenge 2: Choose the Correct Door")
-    keys = int(input("How many keys did you find?"))
+    keys = int(input("How many keys did you find? "))
     choose_door(keys)
 
 
@@ -58,7 +58,7 @@ def can_escape(key, password, alarm):
     # The player must know the final password.
     # The alarm must NOT be active.
     
-    # TODO: Wrote a conditional statement.
+    # TODO: Write a conditional statement.
     # Return True if the door should open.
     # Otherwise, return False.
     
@@ -103,7 +103,7 @@ def main():
             print("Goodbye!")
             break
         else:
-            print("Invalid options.")
+            print("Invalid option.")
             
 main()
         

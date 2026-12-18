@@ -54,7 +54,8 @@ def main():
         # Display an error message for an invalid option.
         # Stop the loop when the user chooses to quit.
         
-        pass        
+        # Remove this temporary break when completing Task 4.
+        break
     
     
 main()

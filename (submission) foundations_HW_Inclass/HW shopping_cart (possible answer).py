@@ -1,6 +1,7 @@
 # CSC110 Final Project
 # Homework Topic: Lists
 # Project: Mini Shopping Cart
+# Example Solution
 
 def add_item(cart):
     """Add an item to the shopping cart."""
@@ -18,7 +19,7 @@ def remove_item(cart):
     """Remove an item from the shopping cart."""
     item = input("Enter an item to remove: ")
     
-    # Checl whether the item exists before removing it.
+    # Check whether the item exists before removing it.
     if item in cart:
         cart.remove(item)
         print(item, "removed.")
@@ -31,7 +32,7 @@ def display_cart(cart):
     if len(cart) == 0:
         print("Your cart is empty.")
     else:
-        print("Your shopping cart: ")
+        print("Your shopping cart:")
         
         # Display each item on a separate line.
         for item in cart:
@@ -43,7 +44,7 @@ def main():
     
     print("Welcome to the Mini Shopping Cart.")
     
-    #Repeat the menu until the user chooses to quit.
+    # Repeat the menu until the user chooses to quit.
     while True:
         print("\n1. Add item")
         print("2. Remove item")
@@ -63,5 +64,6 @@ def main():
             break
         else:
             print("Invalid option.")
+    
     
 main()
